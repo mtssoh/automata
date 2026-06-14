@@ -1,0 +1,24 @@
+plugins {
+  id 'java'
+  id 'application'
+}
+
+application {
+  mainClass = 'Main'
+}
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_25
+}
+
+run {
+    standardInput = System.in
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    implementation 'com.moandjiezana.toml:toml4j:0.7.2'
+}
